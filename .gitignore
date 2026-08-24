@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Heavy raw data (re-download with scripts/fetch_data.py or via the notebooks)
+data/raw/*
+
+# Large binary artefacts (regenerate with scripts/run_pipeline.py)
+models/*.pkl
+models/*.npy
+*.npz
+
+# Keep the small evidence artefacts in version control
+!models/metrics.json
+
+# Local caches
+.kagglehub_cache/
+.hf_cache/

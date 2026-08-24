@@ -1,0 +1,22 @@
+column,dtype,n_unique,role,decision,reason,example
+Unnamed: 0,int64,114000,index artifact,DO NOT USE,Row counter leaked into the CSV; carries zero information.,0
+track_id,object,89741,identifier,DO NOT USE,Unique Spotify id; used for de-duplication only.,5SuOikwiRyPMVoIQDJUgSV
+artists,object,31437,metadata (text),DO NOT USE,Free text; cannot be a numeric clustering feature (kept for reporting).,Gen Hoshino
+album_name,object,46589,metadata (text),DO NOT USE,Free text; cannot be a numeric clustering feature (kept for reporting).,Comedy
+track_name,object,73608,metadata (text),DO NOT USE,Free text; cannot be a numeric clustering feature (kept for reporting).,Comedy
+popularity,int64,101,engagement metric,USE ONLY FOR POST-HOC ANALYSIS,"Measures streams/recency, not how a song sounds.",73
+duration_ms,int64,50697,structural attribute,DO NOT USE (primary run),Song length is not a timbral quality and is extremely skewed; see sensitivity notes.,230666
+explicit,bool,2,categorical musical attribute,DO NOT USE (primary run),"Discrete categories (pitch class, major/minor, meter, explicit flag); Euclidean geometry is not meaningful.",False
+danceability,float64,1174,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,0.676
+energy,float64,2083,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,0.461
+key,int64,12,categorical musical attribute,DO NOT USE (primary run),"Discrete categories (pitch class, major/minor, meter, explicit flag); Euclidean geometry is not meaningful.",1
+loudness,float64,19480,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,-6.746
+mode,int64,2,categorical musical attribute,DO NOT USE (primary run),"Discrete categories (pitch class, major/minor, meter, explicit flag); Euclidean geometry is not meaningful.",0
+speechiness,float64,1489,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,0.143
+acousticness,float64,5061,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,0.0322
+instrumentalness,float64,5346,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,1.01e-06
+liveness,float64,1722,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,0.358
+valence,float64,1790,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,0.715
+tempo,float64,45653,numerical audio feature,USE,Continuous perceptual audio characteristic; core of the feature matrix.,87.917
+time_signature,int64,5,categorical musical attribute,DO NOT USE (primary run),"Discrete categories (pitch class, major/minor, meter, explicit flag); Euclidean geometry is not meaningful.",4
+track_genre,object,114,reference label (hidden),USE ONLY FOR POST-HOC ANALYSIS,Curated category label; hidden during clustering to keep the task unsupervised.,acoustic

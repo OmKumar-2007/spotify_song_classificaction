@@ -1,0 +1,527 @@
+{
+  "stats": [
+    {
+      "feature": "danceability",
+      "mean": 0.5632,
+      "std": 0.1753,
+      "min": 0.0513,
+      "25%": 0.45,
+      "50%": 0.576,
+      "75%": 0.692,
+      "max": 0.985,
+      "skew": -0.3678
+    },
+    {
+      "feature": "energy",
+      "mean": 0.6354,
+      "std": 0.2557,
+      "min": 0.0,
+      "25%": 0.458,
+      "50%": 0.677,
+      "75%": 0.853,
+      "max": 1.0,
+      "skew": -0.557
+    },
+    {
+      "feature": "loudness",
+      "mean": -8.4752,
+      "std": 5.1792,
+      "min": -46.591,
+      "25%": -10.3075,
+      "50%": -7.177,
+      "75%": -5.104,
+      "max": 4.532,
+      "skew": -1.9393
+    },
+    {
+      "feature": "speechiness",
+      "mean": 0.0876,
+      "std": 0.1133,
+      "min": 0.0221,
+      "25%": 0.036,
+      "50%": 0.049,
+      "75%": 0.086,
+      "max": 0.965,
+      "skew": 4.5457
+    },
+    {
+      "feature": "acousticness",
+      "mean": 0.328,
+      "std": 0.3381,
+      "min": 0.0,
+      "25%": 0.0171,
+      "50%": 0.188,
+      "75%": 0.624,
+      "max": 0.996,
+      "skew": 0.6566
+    },
+    {
+      "feature": "instrumentalness",
+      "mean": 0.1726,
+      "std": 0.3231,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0001,
+      "75%": 0.094,
+      "max": 1.0,
+      "skew": 1.5704
+    },
+    {
+      "feature": "liveness",
+      "mean": 0.2166,
+      "std": 0.1943,
+      "min": 0.0092,
+      "25%": 0.0982,
+      "50%": 0.132,
+      "75%": 0.278,
+      "max": 1.0,
+      "skew": 2.0666
+    },
+    {
+      "feature": "valence",
+      "mean": 0.4703,
+      "std": 0.2624,
+      "min": 0.0,
+      "25%": 0.25,
+      "50%": 0.458,
+      "75%": 0.683,
+      "max": 0.995,
+      "skew": 0.1292
+    },
+    {
+      "feature": "tempo",
+      "mean": 122.272,
+      "std": 29.707,
+      "min": 30.2,
+      "25%": 99.515,
+      "50%": 122.021,
+      "75%": 140.0875,
+      "max": 243.372,
+      "skew": 0.2907
+    },
+    {
+      "feature": "duration_ms",
+      "mean": 229244.8115,
+      "std": 111758.7785,
+      "min": 15800.0,
+      "25%": 173160.0,
+      "50%": 213386.0,
+      "75%": 264360.0,
+      "max": 5237295.0,
+      "skew": 10.8353
+    },
+    {
+      "feature": "popularity",
+      "mean": 33.1918,
+      "std": 20.5928,
+      "min": 0.0,
+      "25%": 19.0,
+      "50%": 33.0,
+      "75%": 49.0,
+      "max": 100.0,
+      "skew": 0.0715
+    }
+  ],
+  "correlations": {
+    "energy~loudness": 0.759,
+    "energy~acousticness": -0.735,
+    "danceability~valence": 0.488,
+    "tempo~danceability": -0.045,
+    "valence~energy": 0.252,
+    "loudness~acousticness": -0.585,
+    "energy~popularity": 0.014,
+    "acousticness~popularity": -0.039,
+    "instrumentalness~loudness": -0.434
+  },
+  "skew": {
+    "danceability": -0.368,
+    "energy": -0.557,
+    "loudness": -1.939,
+    "speechiness": 4.546,
+    "acousticness": 0.657,
+    "instrumentalness": 1.57,
+    "liveness": 2.067,
+    "valence": 0.129,
+    "tempo": 0.291,
+    "duration_ms": 10.835
+  },
+  "outliers": [
+    {
+      "feature": "danceability",
+      "min": 0.0513,
+      "q1": 0.45,
+      "median": 0.576,
+      "q3": 0.692,
+      "max": 0.985,
+      "iqr_lower_fence": 0.08700000000000013,
+      "iqr_upper_fence": 1.0549999999999997,
+      "n_outliers_iqr": 317,
+      "pct_outliers_iqr": 0.35386178181128114,
+      "skew": -0.3678070787459125
+    },
+    {
+      "feature": "energy",
+      "min": 2.02e-05,
+      "q1": 0.458,
+      "median": 0.677,
+      "q3": 0.853,
+      "max": 1.0,
+      "iqr_lower_fence": -0.1344999999999999,
+      "iqr_upper_fence": 1.4455,
+      "n_outliers_iqr": 0,
+      "pct_outliers_iqr": 0.0,
+      "skew": -0.5570139739931772
+    },
+    {
+      "feature": "loudness",
+      "min": -46.591,
+      "q1": -10.307500000000001,
+      "median": -7.177,
+      "q3": -5.104,
+      "max": 4.532,
+      "iqr_lower_fence": -18.112750000000002,
+      "iqr_upper_fence": 2.701250000000001,
+      "n_outliers_iqr": 4939,
+      "pct_outliers_iqr": 5.513322840271034,
+      "skew": -1.93925670899563
+    },
+    {
+      "feature": "speechiness",
+      "min": 0.0221,
+      "q1": 0.036,
+      "median": 0.049,
+      "q3": 0.086,
+      "max": 0.965,
+      "iqr_lower_fence": -0.039,
+      "iqr_upper_fence": 0.16099999999999998,
+      "n_outliers_iqr": 10644,
+      "pct_outliers_iqr": 11.881718629650715,
+      "skew": 4.545728539724655
+    },
+    {
+      "feature": "acousticness",
+      "min": 0.0,
+      "q1": 0.0171,
+      "median": 0.188,
+      "q3": 0.624,
+      "max": 0.996,
+      "iqr_lower_fence": -0.89325,
+      "iqr_upper_fence": 1.5343499999999999,
+      "n_outliers_iqr": 0,
+      "pct_outliers_iqr": 0.0,
+      "skew": 0.6565749224876255
+    },
+    {
+      "feature": "instrumentalness",
+      "min": 0.0,
+      "q1": 0.0,
+      "median": 5.7e-05,
+      "q3": 0.09395,
+      "max": 1.0,
+      "iqr_lower_fence": -0.14092500000000002,
+      "iqr_upper_fence": 0.23487500000000003,
+      "n_outliers_iqr": 19618,
+      "pct_outliers_iqr": 21.89924427625777,
+      "skew": 1.5703952942022272
+    },
+    {
+      "feature": "liveness",
+      "min": 0.00925,
+      "q1": 0.0982,
+      "median": 0.132,
+      "q3": 0.278,
+      "max": 1.0,
+      "iqr_lower_fence": -0.17150000000000004,
+      "iqr_upper_fence": 0.5477000000000001,
+      "n_outliers_iqr": 6969,
+      "pct_outliers_iqr": 7.779377783731288,
+      "skew": 2.066594766716654
+    },
+    {
+      "feature": "valence",
+      "min": 0.0,
+      "q1": 0.25,
+      "median": 0.458,
+      "q3": 0.683,
+      "max": 0.995,
+      "iqr_lower_fence": -0.3995000000000001,
+      "iqr_upper_fence": 1.3325,
+      "n_outliers_iqr": 0,
+      "pct_outliers_iqr": 0.0,
+      "skew": 0.12923646146082585
+    },
+    {
+      "feature": "tempo",
+      "min": 30.2,
+      "q1": 99.515,
+      "median": 122.021,
+      "q3": 140.08749999999998,
+      "max": 243.372,
+      "iqr_lower_fence": 38.656250000000036,
+      "iqr_upper_fence": 200.94624999999994,
+      "n_outliers_iqr": 368,
+      "pct_outliers_iqr": 0.41079222620363237,
+      "skew": 0.29072427629436365
+    }
+  ],
+  "pca_variance": [
+    {
+      "component": "PC1",
+      "eigenvalue": 2.87241,
+      "explained_variance_ratio": 0.31915,
+      "cumulative_explained_variance": 0.31915
+    },
+    {
+      "component": "PC2",
+      "eigenvalue": 1.43925,
+      "explained_variance_ratio": 0.15991,
+      "cumulative_explained_variance": 0.47907
+    },
+    {
+      "component": "PC3",
+      "eigenvalue": 1.25218,
+      "explained_variance_ratio": 0.13913,
+      "cumulative_explained_variance": 0.6182
+    },
+    {
+      "component": "PC4",
+      "eigenvalue": 0.90808,
+      "explained_variance_ratio": 0.1009,
+      "cumulative_explained_variance": 0.71909
+    },
+    {
+      "component": "PC5",
+      "eigenvalue": 0.86893,
+      "explained_variance_ratio": 0.09655,
+      "cumulative_explained_variance": 0.81564
+    },
+    {
+      "component": "PC6",
+      "eigenvalue": 0.73747,
+      "explained_variance_ratio": 0.08194,
+      "cumulative_explained_variance": 0.89758
+    },
+    {
+      "component": "PC7",
+      "eigenvalue": 0.45913,
+      "explained_variance_ratio": 0.05101,
+      "cumulative_explained_variance": 0.94859
+    },
+    {
+      "component": "PC8",
+      "eigenvalue": 0.32472,
+      "explained_variance_ratio": 0.03608,
+      "cumulative_explained_variance": 0.98467
+    },
+    {
+      "component": "PC9",
+      "eigenvalue": 0.13793,
+      "explained_variance_ratio": 0.01533,
+      "cumulative_explained_variance": 1.0
+    }
+  ],
+  "n_for_90": 7,
+  "n_for_95": 8,
+  "loadings": [
+    {
+      "index": "PC1",
+      "danceability": 0.2501,
+      "energy": 0.5079,
+      "loudness": 0.5165,
+      "speechiness": 0.0955,
+      "acousticness": -0.438,
+      "instrumentalness": -0.2814,
+      "liveness": 0.0909,
+      "valence": 0.2958,
+      "tempo": 0.1921
+    },
+    {
+      "index": "PC2",
+      "danceability": 0.5656,
+      "energy": -0.2816,
+      "loudness": -0.0766,
+      "speechiness": 0.041,
+      "acousticness": 0.3059,
+      "instrumentalness": -0.3153,
+      "liveness": -0.2111,
+      "valence": 0.5261,
+      "tempo": -0.281
+    },
+    {
+      "index": "PC3",
+      "danceability": -0.1058,
+      "energy": 0.0042,
+      "loudness": -0.0502,
+      "speechiness": 0.6419,
+      "acousticness": 0.2161,
+      "instrumentalness": -0.2055,
+      "liveness": 0.6755,
+      "valence": -0.0099,
+      "tempo": -0.17
+    },
+    {
+      "index": "PC4",
+      "danceability": -0.3139,
+      "energy": -0.1816,
+      "loudness": 0.0155,
+      "speechiness": -0.2712,
+      "acousticness": 0.3083,
+      "instrumentalness": -0.5114,
+      "liveness": 0.1178,
+      "valence": 0.1621,
+      "tempo": 0.6308
+    },
+    {
+      "index": "PC5",
+      "danceability": 0.2573,
+      "energy": -0.0392,
+      "loudness": -0.2097,
+      "speechiness": 0.5035,
+      "acousticness": 0.0382,
+      "instrumentalness": 0.4058,
+      "liveness": -0.1772,
+      "valence": 0.129,
+      "tempo": 0.6486
+    },
+    {
+      "index": "PC6",
+      "danceability": 0.1382,
+      "energy": 0.0648,
+      "loudness": -0.1633,
+      "speechiness": -0.4537,
+      "acousticness": 0.0023,
+      "instrumentalness": 0.4535,
+      "liveness": 0.5942,
+      "valence": 0.4287,
+      "tempo": 0.0417
+    },
+    {
+      "index": "PC7",
+      "danceability": 0.6244,
+      "energy": -0.2467,
+      "loudness": 0.0304,
+      "speechiness": -0.1775,
+      "acousticness": -0.0982,
+      "instrumentalness": -0.1531,
+      "liveness": 0.2932,
+      "valence": -0.6025,
+      "tempo": 0.1865
+    },
+    {
+      "index": "PC8",
+      "danceability": 0.0838,
+      "energy": 0.1619,
+      "loudness": 0.628,
+      "speechiness": -0.0417,
+      "acousticness": 0.6802,
+      "instrumentalness": 0.298,
+      "liveness": -0.0294,
+      "valence": -0.135,
+      "tempo": 0.0043
+    },
+    {
+      "index": "PC9",
+      "danceability": 0.16,
+      "energy": 0.7327,
+      "loudness": -0.5086,
+      "speechiness": -0.1049,
+      "acousticness": 0.3148,
+      "instrumentalness": -0.1875,
+      "liveness": -0.0755,
+      "valence": -0.1666,
+      "tempo": 0.0091
+    }
+  ],
+  "kmeans_search": [
+    {
+      "k": 2,
+      "inertia": 632595.797731536,
+      "silhouette": 0.25603457085538434,
+      "n_iter": 13,
+      "fit_seconds": 0.97
+    },
+    {
+      "k": 3,
+      "inertia": 561058.8205673085,
+      "silhouette": 0.1657519586390059,
+      "n_iter": 11,
+      "fit_seconds": 1.06
+    },
+    {
+      "k": 4,
+      "inertia": 504715.0616385185,
+      "silhouette": 0.17335251880096608,
+      "n_iter": 13,
+      "fit_seconds": 1.2
+    },
+    {
+      "k": 5,
+      "inertia": 455852.6660776222,
+      "silhouette": 0.17693232193655148,
+      "n_iter": 32,
+      "fit_seconds": 1.23
+    },
+    {
+      "k": 6,
+      "inertia": 414123.35510021343,
+      "silhouette": 0.18989871351544135,
+      "n_iter": 18,
+      "fit_seconds": 1.34
+    },
+    {
+      "k": 7,
+      "inertia": 376640.0188627128,
+      "silhouette": 0.19676777455782846,
+      "n_iter": 17,
+      "fit_seconds": 1.55
+    },
+    {
+      "k": 8,
+      "inertia": 355565.1882021933,
+      "silhouette": 0.17750581183780728,
+      "n_iter": 20,
+      "fit_seconds": 2.48
+    },
+    {
+      "k": 9,
+      "inertia": 337117.68815498945,
+      "silhouette": 0.1818913621639321,
+      "n_iter": 67,
+      "fit_seconds": 1.79
+    },
+    {
+      "k": 10,
+      "inertia": 323251.08863890043,
+      "silhouette": 0.169445246462239,
+      "n_iter": 25,
+      "fit_seconds": 2.2
+    }
+  ],
+  "space_comparison": [
+    {
+      "k": 3,
+      "silhouette_pca90": 0.178,
+      "silhouette_original": 0.1658
+    },
+    {
+      "k": 4,
+      "silhouette_pca90": 0.187,
+      "silhouette_original": 0.1734
+    },
+    {
+      "k": 5,
+      "silhouette_pca90": 0.1893,
+      "silhouette_original": 0.1769
+    },
+    {
+      "k": 6,
+      "silhouette_pca90": 0.2039,
+      "silhouette_original": 0.1899
+    },
+    {
+      "k": 7,
+      "silhouette_pca90": 0.2128,
+      "silhouette_original": 0.1968
+    }
+  ]
+}

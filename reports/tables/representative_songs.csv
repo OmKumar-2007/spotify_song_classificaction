@@ -1,0 +1,71 @@
+track_name,artists,track_genre,distance_to_centroid,cluster,type
+Yo Quiero Vivir,Manuel Carrasco,latin,0.299,0,centroid-typical
+Dernière Danse,Yves V;Axel Cooper;SHANGUY,progressive-house,0.432,0,centroid-typical
+One Touch,Jess Glynne;Jax Jones,house,0.498,0,centroid-typical
+High On That New Love,Autograf;Tiina,deep-house,0.527,0,centroid-typical
+All Night (BTS World Original Soundtrack) [Pt. 3],BTS;Juice WRLD,k-pop,0.541,0,centroid-typical
+"Quevedo: Bzrp Music Sessions, Vol. 52",Bizarrap;Quevedo,hip-hop,,0,most-popular
+La Bachata,Manuel Turizo,latin,,0,most-popular
+Me Porto Bonito,Bad Bunny;Chencho Corleone,latin,,0,most-popular
+Under The Influence,Chris Brown,dance,,0,most-popular
+I Ain't Worried,OneRepublic,piano,,0,most-popular
+Yeshuvin Koodulla Yathra,Dr. Blesson Memana,malay,0.471,1,centroid-typical
+That Heart Belongs To Me,George Jones,honky-tonk,0.472,1,centroid-typical
+讓懂你的人愛你,William So,cantopop,0.479,1,centroid-typical
+"愛不由我 (電視劇《親愛的, 熱愛的》插曲)",Azora Chin,mandopop,0.54,1,centroid-typical
+Tudo Vai Passar,Gabriel Brito,gospel,0.543,1,centroid-typical
+Glimpse of Us,Joji,pop,,1,most-popular
+Another Love,Tom Odell,chill,,1,most-popular
+I Wanna Be Yours,Arctic Monkeys,garage,,1,most-popular
+Until I Found You,Stephen Sanchez,pop,,1,most-popular
+Running Up That Hill (A Deal With God),Kate Bush,piano,,1,most-popular
+Temple of New Jerusalem,Therion,black-metal,0.588,2,centroid-typical
+Natural High - Mike Dunn Extended Black Glitter MixX,Mike Dunn,chicago-house,0.62,2,centroid-typical
+Natural High - Mike Dunn Extended Black Glitter MixX,Mike Dunn,chicago-house,0.62,2,centroid-typical
+Hydro Cubes,Drexciya,detroit-techno,0.622,2,centroid-typical
+The Box,K-Hand,detroit-techno,0.665,2,centroid-typical
+Freaks,Surf Curse,indie-pop,,2,most-popular
+YKWIM?,Yot Club,indie-pop,,2,most-popular
+Apocalypse,Cigarettes After Sex,ambient,,2,most-popular
+Washing Machine Heart,Mitski,indie-pop,,2,most-popular
+Alien Blues,Vundabar,garage,,2,most-popular
+Arizona,Jessi Campbell,comedy,0.804,3,centroid-typical
+Southern Words,Jeff Foxworthy,comedy,0.818,3,centroid-typical
+"Rock, Paper, Scissors, Jesus",Chad Daniels,comedy,0.822,3,centroid-typical
+God Loves Fags?,Big Jay Oakerson,comedy,0.842,3,centroid-typical
+L Gaga,Andrew Norelli,comedy,0.886,3,centroid-typical
+Flowers,Lauren Spencer Smith,singer-songwriter,,3,most-popular
+Chop (Nouvelle École),Fresh,french,,3,most-popular
+Carry On,XXXTENTACION,emo,,3,most-popular
+Dead and Cold,SadBoyProlific,sad,,3,most-popular
+Alone With You,Arz,chill,,3,most-popular
+III - The End Complete,Coheed and Cambria,emo,0.408,4,centroid-typical
+Ghost,Badflower,grunge,0.455,4,centroid-typical
+Blind Faith,Chase & Status;Liam Bailey,drum-and-bass,0.509,4,centroid-typical
+Lost In The Wild,WALK THE MOON,alt-rock,0.521,4,centroid-typical
+Loser,3 Doors Down,grunge,0.528,4,centroid-typical
+Unholy (feat. Kim Petras),Sam Smith;Kim Petras,dance,,4,most-popular
+I'm Good (Blue),David Guetta;Bebe Rexha,dance,,4,most-popular
+Tití Me Preguntó,Bad Bunny,latin,,4,most-popular
+As It Was,Harry Styles,pop,,4,most-popular
+Sweater Weather,The Neighbourhood,alt-rock,,4,most-popular
+"Danse macabre, Op. 40",Philharmonia Orchestra;Charles Dutoit,british,0.556,5,centroid-typical
+Red Gold Yesterday,LUCHS,ambient,0.634,5,centroid-typical
+Il barbiere di Siviglia: Overture (Sinfonia),Gioachino Rossini;Academy of St. Martin in the Fields;Sir Neville Marriner,opera,0.651,5,centroid-typical
+Merry Christmas Mr. Lawrence (Arr. for Piano),Ryuichi Sakamoto;Lang Lang,ambient,0.675,5,centroid-typical
+"Hayat Ağacı Süiti, Op. 100: III. Ece",Fazıl Say;Jamal Aliyev,piano,0.69,5,centroid-typical
+everything i wanted,Billie Eilish,electro,,5,most-popular
+rises the moon,Liana Flores,indie-pop,,5,most-popular
+Fourth of July,Sufjan Stevens,singer-songwriter,,5,most-popular
+Lights Are On,Tom Rosenthal,british,,5,most-popular
+Brown Sleep Noise,Sleep Miracle,sleep,,5,most-popular
+Ik Vaari Aa,Pritam;Arijit Singh,indian,0.698,6,centroid-typical
+"Ik Vaari Aa (From ""Raabta"")",Pritam;Arijit Singh,indian,0.698,6,centroid-typical
+Leve Com Você - Ao Vivo,Natiruts,brazil,0.731,6,centroid-typical
+Fogueira - Jorge & Mateus Elétrico,Jorge & Mateus,sertanejo,0.798,6,centroid-typical
+Se Amasse Ele - Ao Vivo,Matheus & Kauan,sertanejo,0.839,6,centroid-typical
+Ojitos Lindos,Bad Bunny;Bomba Estéreo,latin,,6,most-popular
+Tarot,Bad Bunny;Jhayco,latin,,6,most-popular
+"Sex, Drugs, Etc.",Beach Weather,rock,,6,most-popular
+Save Your Tears,The Weeknd,pop,,6,most-popular
+You Proof,Morgan Wallen,country,,6,most-popular

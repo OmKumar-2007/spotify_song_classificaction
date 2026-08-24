@@ -1,0 +1,1094 @@
+{
+  "seed": 42,
+  "final_k": 7,
+  "raw": {
+    "shape": [
+      114000,
+      21
+    ],
+    "n_missing_total": 1,
+    "missing_by_column": {
+      "artists": 1,
+      "album_name": 1,
+      "track_name": 1
+    },
+    "n_duplicate_rows": 0,
+    "n_duplicate_track_ids": 24259,
+    "n_unique_track_ids": 89741,
+    "nunique": {
+      "Unnamed: 0": 114000,
+      "track_id": 89741,
+      "artists": 31437,
+      "album_name": 46589,
+      "track_name": 73608,
+      "popularity": 101,
+      "duration_ms": 50697,
+      "explicit": 2,
+      "danceability": 1174,
+      "energy": 2083,
+      "key": 12,
+      "loudness": 19480,
+      "mode": 2,
+      "speechiness": 1489,
+      "acousticness": 5061,
+      "instrumentalness": 5346,
+      "liveness": 1722,
+      "valence": 1790,
+      "tempo": 45653,
+      "time_signature": 5,
+      "track_genre": 114
+    },
+    "dtypes": {
+      "Unnamed: 0": "int64",
+      "track_id": "object",
+      "artists": "object",
+      "album_name": "object",
+      "track_name": "object",
+      "popularity": "int64",
+      "duration_ms": "int64",
+      "explicit": "bool",
+      "danceability": "float64",
+      "energy": "float64",
+      "key": "int64",
+      "loudness": "float64",
+      "mode": "int64",
+      "speechiness": "float64",
+      "acousticness": "float64",
+      "instrumentalness": "float64",
+      "liveness": "float64",
+      "valence": "float64",
+      "tempo": "float64",
+      "time_signature": "int64",
+      "track_genre": "object"
+    }
+  },
+  "cleaning": {
+    "n_rows_in": 114000,
+    "dropped_artifact_cols": [
+      "Unnamed: 0"
+    ],
+    "rows_dropped_missing": 1,
+    "rows_dropped_duplicate_id": 24259,
+    "rows_dropped_bad_duration": 0,
+    "rows_dropped_bad_tempo": 157,
+    "rows_dropped_out_of_range": 0,
+    "n_rows_out": 89583,
+    "n_unique_track_ids_out": 89583,
+    "loudness_positive_kept": 68
+  },
+  "descriptive_stats": [
+    {
+      "feature": "danceability",
+      "mean": 0.5632,
+      "std": 0.1753,
+      "min": 0.0513,
+      "25%": 0.45,
+      "50%": 0.576,
+      "75%": 0.692,
+      "max": 0.985,
+      "skew": -0.3678
+    },
+    {
+      "feature": "energy",
+      "mean": 0.6354,
+      "std": 0.2557,
+      "min": 0.0,
+      "25%": 0.458,
+      "50%": 0.677,
+      "75%": 0.853,
+      "max": 1.0,
+      "skew": -0.557
+    },
+    {
+      "feature": "loudness",
+      "mean": -8.4752,
+      "std": 5.1792,
+      "min": -46.591,
+      "25%": -10.3075,
+      "50%": -7.177,
+      "75%": -5.104,
+      "max": 4.532,
+      "skew": -1.9393
+    },
+    {
+      "feature": "speechiness",
+      "mean": 0.0876,
+      "std": 0.1133,
+      "min": 0.0221,
+      "25%": 0.036,
+      "50%": 0.049,
+      "75%": 0.086,
+      "max": 0.965,
+      "skew": 4.5457
+    },
+    {
+      "feature": "acousticness",
+      "mean": 0.328,
+      "std": 0.3381,
+      "min": 0.0,
+      "25%": 0.0171,
+      "50%": 0.188,
+      "75%": 0.624,
+      "max": 0.996,
+      "skew": 0.6566
+    },
+    {
+      "feature": "instrumentalness",
+      "mean": 0.1726,
+      "std": 0.3231,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0001,
+      "75%": 0.094,
+      "max": 1.0,
+      "skew": 1.5704
+    },
+    {
+      "feature": "liveness",
+      "mean": 0.2166,
+      "std": 0.1943,
+      "min": 0.0092,
+      "25%": 0.0982,
+      "50%": 0.132,
+      "75%": 0.278,
+      "max": 1.0,
+      "skew": 2.0666
+    },
+    {
+      "feature": "valence",
+      "mean": 0.4703,
+      "std": 0.2624,
+      "min": 0.0,
+      "25%": 0.25,
+      "50%": 0.458,
+      "75%": 0.683,
+      "max": 0.995,
+      "skew": 0.1292
+    },
+    {
+      "feature": "tempo",
+      "mean": 122.272,
+      "std": 29.707,
+      "min": 30.2,
+      "25%": 99.515,
+      "50%": 122.021,
+      "75%": 140.0875,
+      "max": 243.372,
+      "skew": 0.2907
+    },
+    {
+      "feature": "duration_ms",
+      "mean": 229244.8115,
+      "std": 111758.7785,
+      "min": 15800.0,
+      "25%": 173160.0,
+      "50%": 213386.0,
+      "75%": 264360.0,
+      "max": 5237295.0,
+      "skew": 10.8353
+    },
+    {
+      "feature": "popularity",
+      "mean": 33.1918,
+      "std": 20.5928,
+      "min": 0.0,
+      "25%": 19.0,
+      "50%": 33.0,
+      "75%": 49.0,
+      "max": 100.0,
+      "skew": 0.0715
+    }
+  ],
+  "correlations": {
+    "energy~loudness": 0.759,
+    "energy~acousticness": -0.735,
+    "danceability~valence": 0.488,
+    "tempo~danceability": -0.045,
+    "valence~energy": 0.252,
+    "loudness~acousticness": -0.585,
+    "instrumentalness~loudness": -0.434,
+    "energy~popularity": 0.014,
+    "acousticness~popularity": -0.039
+  },
+  "skew": {
+    "danceability": -0.368,
+    "energy": -0.557,
+    "loudness": -1.939,
+    "speechiness": 4.546,
+    "acousticness": 0.657,
+    "instrumentalness": 1.57,
+    "liveness": 2.067,
+    "valence": 0.129,
+    "tempo": 0.291,
+    "duration_ms": 10.835,
+    "popularity": 0.072
+  },
+  "explicit_counts": {
+    "False": 81879,
+    "True": 7704
+  },
+  "time_signature_counts": {
+    "4": 79543,
+    "3": 7604,
+    "5": 1585,
+    "1": 846,
+    "0": 5
+  },
+  "mode_counts": {
+    "1": 57054,
+    "0": 32529
+  },
+  "key_counts": {
+    "0": 10336,
+    "1": 8547,
+    "2": 9308,
+    "3": 2763,
+    "4": 7129,
+    "5": 7302,
+    "6": 6132,
+    "7": 10542,
+    "8": 5558,
+    "9": 8988,
+    "10": 5858,
+    "11": 7120
+  },
+  "n_genres": 113,
+  "feature_matrix": {
+    "n_rows": 89583,
+    "n_features": 9,
+    "features": [
+      "danceability",
+      "energy",
+      "loudness",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo"
+    ]
+  },
+  "pca": {
+    "explained_variance_ratio": [
+      0.31915,
+      0.15991,
+      0.13913,
+      0.1009,
+      0.09655,
+      0.08194,
+      0.05101,
+      0.03608,
+      0.01533
+    ],
+    "cumulative": [
+      0.31915,
+      0.47907,
+      0.6182,
+      0.71909,
+      0.81564,
+      0.89758,
+      0.94859,
+      0.98467,
+      1.0
+    ],
+    "n_for_90": 7,
+    "n_for_95": 8,
+    "top_loadings": {
+      "PC1": {
+        "loudness": 0.516,
+        "energy": 0.508,
+        "acousticness": -0.438
+      },
+      "PC2": {
+        "danceability": 0.566,
+        "valence": 0.526,
+        "instrumentalness": -0.315
+      },
+      "PC3": {
+        "liveness": 0.675,
+        "speechiness": 0.642,
+        "acousticness": 0.216
+      }
+    }
+  },
+  "kmeans_search": [
+    {
+      "k": 2,
+      "inertia": 632595.797731536,
+      "silhouette": 0.25603457085538434,
+      "n_iter": 13,
+      "fit_seconds": 0.85
+    },
+    {
+      "k": 3,
+      "inertia": 561058.8205673085,
+      "silhouette": 0.1657519586390059,
+      "n_iter": 11,
+      "fit_seconds": 1.11
+    },
+    {
+      "k": 4,
+      "inertia": 504715.0616385185,
+      "silhouette": 0.17335251880096608,
+      "n_iter": 13,
+      "fit_seconds": 1.29
+    },
+    {
+      "k": 5,
+      "inertia": 455852.6660776222,
+      "silhouette": 0.17693232193655148,
+      "n_iter": 32,
+      "fit_seconds": 1.23
+    },
+    {
+      "k": 6,
+      "inertia": 414123.35510021343,
+      "silhouette": 0.18989871351544135,
+      "n_iter": 18,
+      "fit_seconds": 1.41
+    },
+    {
+      "k": 7,
+      "inertia": 376640.0188627128,
+      "silhouette": 0.19676777455782846,
+      "n_iter": 17,
+      "fit_seconds": 1.58
+    },
+    {
+      "k": 8,
+      "inertia": 355565.1882021933,
+      "silhouette": 0.17750581183780728,
+      "n_iter": 20,
+      "fit_seconds": 2.73
+    },
+    {
+      "k": 9,
+      "inertia": 337117.68815498945,
+      "silhouette": 0.1818913621639321,
+      "n_iter": 67,
+      "fit_seconds": 1.82
+    },
+    {
+      "k": 10,
+      "inertia": 323251.08863890043,
+      "silhouette": 0.169445246462239,
+      "n_iter": 25,
+      "fit_seconds": 2.3
+    }
+  ],
+  "kmeans_search_pca_space": [
+    {
+      "k": 2,
+      "inertia": 591423.0013373459,
+      "silhouette": 0.2656137617118835,
+      "n_iter": 9,
+      "fit_seconds": 0.98
+    },
+    {
+      "k": 3,
+      "inertia": 519819.2523494144,
+      "silhouette": 0.17798400202529027,
+      "n_iter": 17,
+      "fit_seconds": 1.11
+    },
+    {
+      "k": 4,
+      "inertia": 463523.96741308103,
+      "silhouette": 0.18704694492629825,
+      "n_iter": 22,
+      "fit_seconds": 1.22
+    },
+    {
+      "k": 5,
+      "inertia": 415632.32782451063,
+      "silhouette": 0.18926419256342683,
+      "n_iter": 24,
+      "fit_seconds": 1.24
+    },
+    {
+      "k": 6,
+      "inertia": 373968.2000694653,
+      "silhouette": 0.20390241948104953,
+      "n_iter": 24,
+      "fit_seconds": 1.31
+    },
+    {
+      "k": 7,
+      "inertia": 337677.29043956124,
+      "silhouette": 0.21279060286437337,
+      "n_iter": 19,
+      "fit_seconds": 1.68
+    },
+    {
+      "k": 8,
+      "inertia": 316701.2037378395,
+      "silhouette": 0.19556212843746743,
+      "n_iter": 22,
+      "fit_seconds": 2.66
+    },
+    {
+      "k": 9,
+      "inertia": 298373.1301344115,
+      "silhouette": 0.1996010283571546,
+      "n_iter": 14,
+      "fit_seconds": 2.23
+    },
+    {
+      "k": 10,
+      "inertia": 284506.9652304179,
+      "silhouette": 0.1859642883461667,
+      "n_iter": 43,
+      "fit_seconds": 2.19
+    }
+  ],
+  "final_kmeans": {
+    "k": 7,
+    "silhouette_full_sample": 0.19676777455782846,
+    "inertia": 376640.0188627128,
+    "iterations": 17
+  },
+  "per_cluster_silhouette": [
+    {
+      "cluster": 0,
+      "mean": 0.1893,
+      "count": 3047
+    },
+    {
+      "cluster": 1,
+      "mean": 0.2086,
+      "count": 1977
+    },
+    {
+      "cluster": 2,
+      "mean": 0.1679,
+      "count": 1098
+    },
+    {
+      "cluster": 3,
+      "mean": 0.4832,
+      "count": 125
+    },
+    {
+      "cluster": 4,
+      "mean": 0.1837,
+      "count": 2344
+    },
+    {
+      "cluster": 5,
+      "mean": 0.2704,
+      "count": 673
+    },
+    {
+      "cluster": 6,
+      "mean": 0.1648,
+      "count": 736
+    }
+  ],
+  "space_agreement": {
+    "ari_original_vs_pca_space": 0.9634,
+    "silhouette_pca_space_final_k": 0.2128
+  },
+  "dbscan_kdistance_percentiles": {
+    "50": 0.848,
+    "75": 1.08,
+    "90": 1.347,
+    "95": 1.545,
+    "97.5": 1.777,
+    "99": 2.149
+  },
+  "dbscan_sweep": [
+    {
+      "eps": 0.5,
+      "min_samples": 10,
+      "n_clusters": 20,
+      "noise_pct": 93.58,
+      "largest_cluster_pct": 75.72,
+      "silhouette_no_noise": 0.03107383524196873
+    },
+    {
+      "eps": 0.5,
+      "min_samples": 20,
+      "n_clusters": 2,
+      "noise_pct": 99.47,
+      "largest_cluster_pct": 58.88,
+      "silhouette_no_noise": 0.48251383001474085
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 10,
+      "n_clusters": 15,
+      "noise_pct": 39.4,
+      "largest_cluster_pct": 94.56,
+      "silhouette_no_noise": -0.23063672544139535
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 20,
+      "n_clusters": 5,
+      "noise_pct": 49.09,
+      "largest_cluster_pct": 90.96,
+      "silhouette_no_noise": -0.025377297862665373
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 10,
+      "n_clusters": 8,
+      "noise_pct": 17.68,
+      "largest_cluster_pct": 99.57,
+      "silhouette_no_noise": 0.004172185585152162
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 20,
+      "n_clusters": 3,
+      "noise_pct": 25.45,
+      "largest_cluster_pct": 95.15,
+      "silhouette_no_noise": 0.31812293152482624
+    },
+    {
+      "eps": 1.3,
+      "min_samples": 10,
+      "n_clusters": 3,
+      "noise_pct": 4.83,
+      "largest_cluster_pct": 99.25,
+      "silhouette_no_noise": 0.21235302641138104
+    },
+    {
+      "eps": 1.3,
+      "min_samples": 20,
+      "n_clusters": 2,
+      "noise_pct": 6.97,
+      "largest_cluster_pct": 99.54,
+      "silhouette_no_noise": 0.5835483412710585
+    },
+    {
+      "eps": 1.8,
+      "min_samples": 10,
+      "n_clusters": 4,
+      "noise_pct": 0.85,
+      "largest_cluster_pct": 99.02,
+      "silhouette_no_noise": 0.3130288024510832
+    },
+    {
+      "eps": 1.8,
+      "min_samples": 20,
+      "n_clusters": 2,
+      "noise_pct": 1.29,
+      "largest_cluster_pct": 99.15,
+      "silhouette_no_noise": 0.5655882786689345
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 10,
+      "n_clusters": 1,
+      "noise_pct": 0.07,
+      "largest_cluster_pct": 100.0,
+      "silhouette_no_noise": NaN
+    },
+    {
+      "eps": 2.5,
+      "min_samples": 20,
+      "n_clusters": 1,
+      "noise_pct": 0.12,
+      "largest_cluster_pct": 100.0,
+      "silhouette_no_noise": NaN
+    }
+  ],
+  "dbscan_chosen": {
+    "eps": 1.3,
+    "min_samples": 20,
+    "selection_rule": "max silhouette (noise excluded) among configs with >=2 clusters and <=50% noise on the 20k subsample",
+    "subsample_metrics": {
+      "eps": 1.3,
+      "min_samples": 20.0,
+      "n_clusters": 2.0,
+      "noise_pct": 6.97,
+      "largest_cluster_pct": 99.54,
+      "silhouette_no_noise": 0.5835483412710585
+    }
+  },
+  "dbscan_full": {
+    "n_clusters": 3,
+    "noise_count": 2009,
+    "noise_pct": 2.24,
+    "largest_cluster_pct": 96.9,
+    "cluster_sizes": {
+      "0": 86809,
+      "1": 689,
+      "2": 76
+    }
+  },
+  "agglomerative": {
+    "sample_size": 15000,
+    "k": 7,
+    "linkage": "ward",
+    "ari_vs_kmeans_on_sample": 0.4938,
+    "cluster_sizes": {
+      "0": 4711,
+      "1": 4699,
+      "2": 1696,
+      "3": 1073,
+      "4": 150,
+      "5": 1119,
+      "6": 1552
+    }
+  },
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "n_songs": 27523,
+      "danceability": 0.7055,
+      "energy": 0.7158,
+      "loudness": -6.554,
+      "speechiness": 0.0959,
+      "acousticness": 0.2209,
+      "instrumentalness": 0.0204,
+      "liveness": 0.1642,
+      "valence": 0.6975,
+      "tempo": 117.744,
+      "share_pct": 30.7235
+    },
+    {
+      "cluster": 1,
+      "n_songs": 18082,
+      "danceability": 0.5266,
+      "energy": 0.3751,
+      "loudness": -10.6429,
+      "speechiness": 0.0539,
+      "acousticness": 0.6857,
+      "instrumentalness": 0.0318,
+      "liveness": 0.1602,
+      "valence": 0.3928,
+      "tempo": 113.2334,
+      "share_pct": 20.1846
+    },
+    {
+      "cluster": 2,
+      "n_songs": 10094,
+      "danceability": 0.5835,
+      "energy": 0.741,
+      "loudness": -8.4646,
+      "speechiness": 0.0719,
+      "acousticness": 0.1139,
+      "instrumentalness": 0.795,
+      "liveness": 0.1699,
+      "valence": 0.3446,
+      "tempo": 126.8304,
+      "share_pct": 11.2678
+    },
+    {
+      "cluster": 3,
+      "n_songs": 1045,
+      "danceability": 0.5723,
+      "energy": 0.6749,
+      "loudness": -11.2318,
+      "speechiness": 0.8453,
+      "acousticness": 0.7461,
+      "instrumentalness": 0.0071,
+      "liveness": 0.6683,
+      "valence": 0.4418,
+      "tempo": 100.9065,
+      "share_pct": 1.1665
+    },
+    {
+      "cluster": 4,
+      "n_songs": 20162,
+      "danceability": 0.4725,
+      "energy": 0.817,
+      "loudness": -5.3397,
+      "speechiness": 0.0862,
+      "acousticness": 0.077,
+      "instrumentalness": 0.0365,
+      "liveness": 0.1953,
+      "valence": 0.3752,
+      "tempo": 140.6701,
+      "share_pct": 22.5065
+    },
+    {
+      "cluster": 5,
+      "n_songs": 6464,
+      "danceability": 0.35,
+      "energy": 0.1709,
+      "loudness": -21.2584,
+      "speechiness": 0.0523,
+      "acousticness": 0.869,
+      "instrumentalness": 0.7856,
+      "liveness": 0.1565,
+      "valence": 0.1849,
+      "tempo": 104.7977,
+      "share_pct": 7.2157
+    },
+    {
+      "cluster": 6,
+      "n_songs": 6213,
+      "danceability": 0.5202,
+      "energy": 0.7521,
+      "loudness": -7.1059,
+      "speechiness": 0.0883,
+      "acousticness": 0.2906,
+      "instrumentalness": 0.0767,
+      "liveness": 0.744,
+      "valence": 0.504,
+      "tempo": 123.3007,
+      "share_pct": 6.9355
+    }
+  ],
+  "cluster_zprofiles": [
+    {
+      "cluster": 0,
+      "danceability": 0.812,
+      "energy": 0.315,
+      "loudness": 0.371,
+      "speechiness": 0.073,
+      "acousticness": -0.317,
+      "instrumentalness": -0.471,
+      "liveness": -0.269,
+      "valence": 0.866,
+      "tempo": -0.152
+    },
+    {
+      "cluster": 1,
+      "danceability": -0.209,
+      "energy": -1.018,
+      "loudness": -0.419,
+      "speechiness": -0.298,
+      "acousticness": 1.058,
+      "instrumentalness": -0.436,
+      "liveness": -0.29,
+      "valence": -0.296,
+      "tempo": -0.304
+    },
+    {
+      "cluster": 2,
+      "danceability": 0.116,
+      "energy": 0.413,
+      "loudness": 0.002,
+      "speechiness": -0.139,
+      "acousticness": -0.633,
+      "instrumentalness": 1.926,
+      "liveness": -0.24,
+      "valence": -0.479,
+      "tempo": 0.153
+    },
+    {
+      "cluster": 3,
+      "danceability": 0.052,
+      "energy": 0.155,
+      "loudness": -0.532,
+      "speechiness": 6.686,
+      "acousticness": 1.237,
+      "instrumentalness": -0.512,
+      "liveness": 2.324,
+      "valence": -0.109,
+      "tempo": -0.719
+    },
+    {
+      "cluster": 4,
+      "danceability": -0.517,
+      "energy": 0.71,
+      "loudness": 0.605,
+      "speechiness": -0.012,
+      "acousticness": -0.742,
+      "instrumentalness": -0.421,
+      "liveness": -0.109,
+      "valence": -0.363,
+      "tempo": 0.619
+    },
+    {
+      "cluster": 5,
+      "danceability": -1.216,
+      "energy": -1.816,
+      "loudness": -2.468,
+      "speechiness": -0.311,
+      "acousticness": 1.6,
+      "instrumentalness": 1.897,
+      "liveness": -0.309,
+      "valence": -1.088,
+      "tempo": -0.588
+    },
+    {
+      "cluster": 6,
+      "danceability": -0.245,
+      "energy": 0.456,
+      "loudness": 0.264,
+      "speechiness": 0.007,
+      "acousticness": -0.111,
+      "instrumentalness": -0.297,
+      "liveness": 2.714,
+      "valence": 0.129,
+      "tempo": 0.035
+    }
+  ],
+  "cluster_distinctive": [
+    {
+      "cluster": 0,
+      "most_distinctive": "valence (+0.87\u03c3), danceability (+0.81\u03c3), instrumentalness (-0.47\u03c3)"
+    },
+    {
+      "cluster": 1,
+      "most_distinctive": "acousticness (+1.06\u03c3), energy (-1.02\u03c3), instrumentalness (-0.44\u03c3)"
+    },
+    {
+      "cluster": 2,
+      "most_distinctive": "instrumentalness (+1.93\u03c3), acousticness (-0.63\u03c3), valence (-0.48\u03c3)"
+    },
+    {
+      "cluster": 3,
+      "most_distinctive": "speechiness (+6.69\u03c3), liveness (+2.32\u03c3), acousticness (+1.24\u03c3)"
+    },
+    {
+      "cluster": 4,
+      "most_distinctive": "acousticness (-0.74\u03c3), energy (+0.71\u03c3), tempo (+0.62\u03c3)"
+    },
+    {
+      "cluster": 5,
+      "most_distinctive": "loudness (-2.47\u03c3), instrumentalness (+1.90\u03c3), energy (-1.82\u03c3)"
+    },
+    {
+      "cluster": 6,
+      "most_distinctive": "liveness (+2.71\u03c3), energy (+0.46\u03c3), instrumentalness (-0.30\u03c3)"
+    }
+  ],
+  "posthoc_genre": {
+    "adjusted_rand_index": 0.0185,
+    "normalized_mutual_info": 0.175,
+    "weighted_purity": 0.0568
+  },
+  "cluster_top_genres": {
+    "0": [
+      [
+        "dancehall",
+        2.9
+      ],
+      [
+        "salsa",
+        2.9
+      ],
+      [
+        "kids",
+        2.8
+      ],
+      [
+        "forro",
+        2.5
+      ],
+      [
+        "dance",
+        2.4
+      ]
+    ],
+    "1": [
+      [
+        "tango",
+        4.3
+      ],
+      [
+        "honky-tonk",
+        4.1
+      ],
+      [
+        "romance",
+        3.8
+      ],
+      [
+        "cantopop",
+        3.8
+      ],
+      [
+        "acoustic",
+        3.5
+      ]
+    ],
+    "2": [
+      [
+        "minimal-techno",
+        7.6
+      ],
+      [
+        "detroit-techno",
+        7.2
+      ],
+      [
+        "study",
+        5.9
+      ],
+      [
+        "grindcore",
+        5.1
+      ],
+      [
+        "chicago-house",
+        5.1
+      ]
+    ],
+    "3": [
+      [
+        "comedy",
+        76.7
+      ],
+      [
+        "show-tunes",
+        3.0
+      ],
+      [
+        "kids",
+        1.8
+      ],
+      [
+        "children",
+        1.8
+      ],
+      [
+        "french",
+        1.5
+      ]
+    ],
+    "4": [
+      [
+        "heavy-metal",
+        3.6
+      ],
+      [
+        "hardstyle",
+        3.2
+      ],
+      [
+        "grunge",
+        3.1
+      ],
+      [
+        "death-metal",
+        3.0
+      ],
+      [
+        "metalcore",
+        3.0
+      ]
+    ],
+    "5": [
+      [
+        "new-age",
+        11.8
+      ],
+      [
+        "ambient",
+        10.2
+      ],
+      [
+        "sleep",
+        9.7
+      ],
+      [
+        "classical",
+        9.7
+      ],
+      [
+        "disney",
+        6.7
+      ]
+    ],
+    "6": [
+      [
+        "pagode",
+        7.5
+      ],
+      [
+        "sertanejo",
+        5.7
+      ],
+      [
+        "samba",
+        4.4
+      ],
+      [
+        "mpb",
+        3.6
+      ],
+      [
+        "forro",
+        3.1
+      ]
+    ]
+  },
+  "popularity": {
+    "by_cluster": [
+      {
+        "cluster": 0,
+        "n": 27523,
+        "mean": 34.47,
+        "median": 35.0,
+        "std": 22.14,
+        "q1": 19.0,
+        "q3": 51.0
+      },
+      {
+        "cluster": 1,
+        "n": 18082,
+        "mean": 33.53,
+        "median": 35.0,
+        "std": 21.09,
+        "q1": 19.0,
+        "q3": 50.0
+      },
+      {
+        "cluster": 2,
+        "n": 10094,
+        "mean": 27.33,
+        "median": 22.0,
+        "std": 17.61,
+        "q1": 13.0,
+        "q3": 42.0
+      },
+      {
+        "cluster": 3,
+        "n": 1045,
+        "mean": 24.57,
+        "median": 23.0,
+        "std": 9.78,
+        "q1": 21.0,
+        "q3": 25.0
+      },
+      {
+        "cluster": 4,
+        "n": 20162,
+        "mean": 35.45,
+        "median": 35.0,
+        "std": 20.12,
+        "q1": 21.0,
+        "q3": 51.0
+      },
+      {
+        "cluster": 5,
+        "n": 6464,
+        "mean": 28.53,
+        "median": 25.0,
+        "std": 20.17,
+        "q1": 12.0,
+        "q3": 46.0
+      },
+      {
+        "cluster": 6,
+        "n": 6213,
+        "mean": 35.01,
+        "median": 38.0,
+        "std": 16.5,
+        "q1": 24.0,
+        "q3": 45.0
+      }
+    ],
+    "test": {
+      "kruskal_h": 1880.19,
+      "p_value": 0.0,
+      "epsilon_squared": 0.0209
+    }
+  },
+  "tsne": {
+    "sample_size": 5000,
+    "perplexity": 40,
+    "input": "PCA-reduced (7 comps)",
+    "kl_divergence": 1.519598364830017,
+    "trustworthiness_k5": 0.9967,
+    "silhouette_of_clusters_in_2d_tsne": 0.2354,
+    "silhouette_of_clusters_in_2d_pca": 0.1389
+  }
+}
